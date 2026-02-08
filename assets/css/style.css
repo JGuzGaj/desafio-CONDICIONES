@@ -1,0 +1,29 @@
+
+.elms-sans-<uniquifier> {
+  font-family: "Elms Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+n
+#ACT1 {
+  background-color: rgb(219, 215, 206);
+text-align: center;
+}
+
+#ACT2 {
+ background-color: rgb(243, 0, 0);
+text-align: center;
+color: rgb(255, 255, 255);
+
+
+}
+
+#ACT3 {
+ background-color: rgb(219, 215, 206);
+text-align: center;
+}
+
+.footer {
+text-align: center;
+}
